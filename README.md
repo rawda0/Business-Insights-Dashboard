@@ -126,21 +126,9 @@ Average Rating  = AVERAGE(Dim_reviews[rating])
 └── 📖 README.md                                    ← This file
 ```
 
----
-
-## 📅 Weekly Learning Journey
-
-| Week | Focus Area |
-|------|-----------|
-| Week 1 | Business analytics basics, Power BI Connectors, Power Query, data quality profiling |
-| Week 2 | Database normalization, Star & Snowflake schemas, filter context, bridge tables |
-| Week 3 | DAX fundamentals, custom measures, real-world data analysis problems |
-| Week 4 | ERD design, SQL, data visualization, insight writing for business decisions |
-| Week 5 | Final project – clean & model data, build dashboard, documentation & presentation |
-| Week 6 | Final project delivery & presentation |
 
 ---
 
 <div align="center">
-  <i>Built with ❤️ by Rawda Attia | Elsewedy University of Technology × Exology</i>
+  <i>Built with  by Rawda Attia | Elsewedy University of Technology × Exology</i>
 </div>
