@@ -1,0 +1,38 @@
+# ============================================
+# .gitignore – Business Insights Dashboard
+# ============================================
+
+# Windows system files
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Personal / private documents (do not upload)
+CamScanner*.pdf
+WhatsApp_Image*.jpeg
+WhatsApp_Image*.jpg
+
+# Power BI cache & temp files
+*.pbix.bak
+*.pbi/
+
+# Microsoft Office temp files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Logs
+*.log
+
+# Node / npm (if any scripts used)
+node_modules/
